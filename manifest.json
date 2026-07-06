@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Profile Viewers Export",
+  "version": "1.0.0",
+  "description": "Exporte au format CSV les personnes ayant consulté votre profil LinkedIn (nom, lien, statut de connexion, rôle).",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": ["https://www.linkedin.com/*"],
+  "action": {
+    "default_title": "Exporter les visiteurs du profil",
+    "default_popup": "popup.html"
+  }
+}

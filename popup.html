@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+        width: 320px;
+        margin: 0;
+        padding: 16px;
+        color: #1d2226;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 4px;
+      }
+      p {
+        font-size: 12px;
+        color: #5e6d77;
+        margin: 0 0 12px;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+        font-weight: 600;
+        border: none;
+        border-radius: 20px;
+        background: #0a66c2;
+        color: #fff;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #004182;
+      }
+      button:disabled {
+        background: #9bb9d4;
+        cursor: default;
+      }
+      a.link {
+        display: inline-block;
+        margin-top: 8px;
+        font-size: 12px;
+        color: #0a66c2;
+      }
+      #status {
+        margin-top: 12px;
+        font-size: 12px;
+        white-space: pre-wrap;
+        color: #386d2c;
+      }
+      #status.err {
+        color: #b24020;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Visiteurs de profil → CSV</h1>
+    <p>
+      Ouvrez la page « Qui a consulté votre profil », puis cliquez sur le bouton.
+    </p>
+    <button id="export">Exporter en CSV</button>
+    <button id="enrich" style="margin-top: 8px; background: #386d2c">
+      + Compléter l'entreprise via les profils (lent)
+    </button>
+    <a class="link" id="open" href="#">Ouvrir la page des visiteurs</a>
+    <div id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
